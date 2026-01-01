@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|c:\\users\\hp\\desktop\\firstblazorapp\\firstblazorapp\\components\\pages\\mycomptwo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|solutionrelative:firstblazorapp\\components\\pages\\mycomptwo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|c:\\users\\hp\\desktop\\firstblazorapp\\firstblazorapp\\components\\pages\\firstcomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|solutionrelative:firstblazorapp\\components\\pages\\firstcomponent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|c:\\users\\hp\\desktop\\firstblazorapp\\firstblazorapp\\components\\pages\\notfound.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|solutionrelative:firstblazorapp\\components\\pages\\notfound.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|c:\\users\\hp\\desktop\\firstblazorapp\\firstblazorapp\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|solutionrelative:firstblazorapp\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|c:\\users\\hp\\desktop\\firstblazorapp\\firstblazorapp\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{924399D4-AB19-33F6-B8C4-B4BD1DAF1319}|FirstBlazorApp\\FirstBlazorApp.csproj|solutionrelative:firstblazorapp\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyCompTwo.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\MyCompTwo.razor",
+              "RelativeDocumentMoniker": "FirstBlazorApp\\Components\\Pages\\MyCompTwo.razor",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\MyCompTwo.razor",
+              "RelativeToolTip": "FirstBlazorApp\\Components\\Pages\\MyCompTwo.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T06:36:47.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotFound.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\NotFound.razor",
+              "RelativeDocumentMoniker": "FirstBlazorApp\\Components\\Pages\\NotFound.razor",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\NotFound.razor",
+              "RelativeToolTip": "FirstBlazorApp\\Components\\Pages\\NotFound.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T05:56:51.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "FirstBlazorApp\\Components\\Pages\\Weather.razor",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "FirstBlazorApp\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T05:56:21.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Error.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\Error.razor",
+              "RelativeDocumentMoniker": "FirstBlazorApp\\Components\\Pages\\Error.razor",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\Error.razor",
+              "RelativeToolTip": "FirstBlazorApp\\Components\\Pages\\Error.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T05:56:07.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FirstComponent.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\FirstComponent.razor",
+              "RelativeDocumentMoniker": "FirstBlazorApp\\Components\\Pages\\FirstComponent.razor",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\FirstBlazorApp\\FirstBlazorApp\\Components\\Pages\\FirstComponent.razor",
+              "RelativeToolTip": "FirstBlazorApp\\Components\\Pages\\FirstComponent.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T05:51:16.717Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

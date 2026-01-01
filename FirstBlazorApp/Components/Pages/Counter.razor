@@ -1,0 +1,117 @@
+﻿@page "/counter"
+@rendermode InteractiveServer
+
+<PageTitle>Professional Counter</PageTitle>
+
+<div class="counter-container">
+    <h1>Professional Counter</h1>
+    <p class="subtitle">Interactive Blazor counter app</p>
+
+    <div class="counter-box">
+        <span class="count">@currentCount</span>
+    </div> 
+
+    <div class="btn-group">
+        <button class="btn increase" @onclick="IncrementCount">Increase</button>
+        <button class="btn decrease" @onclick="DecrementCount" disabled="@(currentCount == 0)">Decrease</button>
+        <button class="btn reset" @onclick="ResetCount" disabled="@(currentCount == 0)">Reset</button>
+    </div>
+</div>
+
+<style>
+    .counter-container {
+        max-width: 400px;
+        margin: 50px auto;
+        padding: 30px;
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+        text-align: center;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    h1 {
+        margin-bottom: 5px;
+        color: #0078D7;
+    }
+
+    .subtitle {
+        color: gray;
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .counter-box {
+        margin: 20px 0;
+        font-size: 60px;
+        font-weight: bold;
+        color: #0078D7;
+        background: #f0f4f8;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: inset 0 4px 6px rgba(0,0,0,0.05);
+    }
+
+    .btn-group {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .btn {
+        padding: 12px 22px;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        color: white;
+        transition: all 0.2s ease;
+    }
+
+    .btn:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+    .increase {
+        background-color: #28a745;
+    }
+    .increase:hover:not(:disabled) {
+        background-color: #218838;
+    }
+
+    .decrease {
+        background-color: #dc3545;
+    }
+    .decrease:hover:not(:disabled) {
+        background-color: #c82333;
+    }
+
+    .reset {
+        background-color: #6c757d;
+    }
+    .reset:hover:not(:disabled) {
+        background-color: #5a6268;
+    }
+</style>
+
+@code {
+    private int currentCount = 0;
+
+    private void IncrementCount()
+    {
+        currentCount++;
+    }
+
+    private void DecrementCount()
+    {
+        if (currentCount > 0)
+            currentCount--;
+    }
+
+    private void ResetCount()
+    {
+        currentCount = 0;
+    }
+}

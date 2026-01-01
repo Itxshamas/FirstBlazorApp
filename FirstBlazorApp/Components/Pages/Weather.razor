@@ -1,0 +1,128 @@
+﻿@page "/weather"
+@attribute [StreamRendering]
+
+<PageTitle>Weather App</PageTitle>
+
+
+<!-- 🟦 HTML START (UI STRUCTURE) -->
+<div class="weather-container">
+
+    <h1>🌤 Weather Forecast</h1>
+    <p class="subtitle">5-day weather outlook</p>
+
+    @if (forecasts == null)
+    {
+        <p class="loading">Loading weather data...</p>
+    }
+    else
+    {
+        <table class="weather-table">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Temp (°C)</th>
+                    <th>Temp (°F)</th>
+                    <th>Summary</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var forecast in forecasts)
+                {
+                    <tr>
+                        <td>@forecast.Date.ToShortDateString()</td>
+                        <td>@forecast.TemperatureC</td>
+                        <td>@forecast.TemperatureF</td>
+                        <td>@forecast.Summary</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>
+<!-- 🟦 HTML END -->
+<!-- 🎨 CSS START (DESIGN / STYLING) -->
+<style>
+    .weather-container {
+        max-width: 700px;
+        margin: 40px auto;
+        padding: 25px;
+        background: white;
+        border-radius: 14px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        font-family: Segoe UI, sans-serif;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 5px;
+    }
+
+    .subtitle {
+        text-align: center;
+        color: gray;
+        margin-bottom: 20px;
+    }
+
+    .loading {
+        text-align: center;
+        font-style: italic;
+    }
+
+    .weather-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .weather-table th,
+        .weather-table td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .weather-table th {
+            background-color: #0078D7;
+            color: white;
+        }
+
+        .weather-table tr:hover {
+            background-color: #f2f2f2;
+        }
+</style>
+<!-- 🎨 CSS END -->
+@code {
+    // ⚙️ C# START (LOGIC + DATA)
+
+    private WeatherForecast[]? forecasts;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Simulate API delay
+        await Task.Delay(800);
+
+        var startDate = DateOnly.FromDateTime(DateTime.Now);
+        var summaries = new[]
+        {
+            "Freezing", "Chilly", "Cool", "Mild", "Warm", "Hot"
+        };
+
+        forecasts = Enumerable.Range(1, 5).Select(index => new WeatherForecast
+        {
+            Date = startDate.AddDays(index),
+            TemperatureC = Random.Shared.Next(-5, 40),
+            Summary = summaries[Random.Shared.Next(summaries.Length)]
+        }).ToArray();
+    }
+
+    private class WeatherForecast
+    {
+        public DateOnly Date { get; set; }
+        public int TemperatureC { get; set; }
+        public string? Summary { get; set; }
+
+        // Calculated Property
+        public int TemperatureF => 32 + (int)(TemperatureC / 0.5556);
+    }
+
+    // ⚙️ C# END
+}

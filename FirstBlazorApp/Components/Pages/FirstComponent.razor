@@ -1,0 +1,29 @@
+﻿@page "/first-component"
+
+<h3>FirstComponent</h3>
+<h2>This is : @name and i am from @address</h2>
+
+@if(name == "Shamas")
+{
+    <button>Hello, Shamas!</button>
+}
+else
+{
+    <h1>You are not Shamas..</h1>
+}
+
+@for (int i = 0; i < 5; i++)
+{
+    <h1>The Values of the variable I: @i</h1>
+}
+
+@foreach (var item in Sports)
+{
+    <h2>@item</h2>
+}
+
+@code {
+    string name = "Shamas";
+    string address = "DHA Phase 2 Near Giga Mall Islamabad";
+    string[] Sports = { "Circket", "Hockey", "Football" };
+}
